@@ -1,13 +1,12 @@
+#include <GLFW/glfw3.h>
+#include <cmath>
+#include <vector>
 #include <iostream>
-//#include <glad/glad.h>  // or <GL/glew.h>
-#include <GLFW/glfw3.h> // window and input
-
+#include "Board.h"
 
 using namespace std;
 
 int main()
 {
-	cout << "Catan" << endl;
-
 	return 0;
 }
